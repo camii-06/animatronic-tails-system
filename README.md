@@ -32,6 +32,7 @@ In active development.
 - Hardware and control systems are being iteratively developed and tested, including fit and constraints for control cables.
 - CAD design finalized and printing material chosen (Anycubic Resin)
 - Software production postponed start date until Winter Break 2026-2027
+- Acquired M5Stack Cardputer (ESP32-S3) for the primary control unit
 
 ## Disclaimer
 
