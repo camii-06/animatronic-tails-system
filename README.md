@@ -28,15 +28,24 @@ This project aims to design and build a lightweight, wearable animatronic tail s
 
 In active development. 
 
+### Planning: May 2025 - December 2026
 - Early-stage CAD design completed and under iteration.
 - Hardware and control systems are being iteratively developed and tested, including fit and constraints for control cables.
-- CAD design finalized (See: Prototype Folder) ~~and printing material chosen (Anycubic Resin)~~ Updated
+- CAD design finalized (See: Prototype Folder) and printing material chosen (Anycubic Resin)
 - Software production postponed start date until Winter Break 2026-2027
 - Acquired M5Stack Cardputer (ESP32-S3) for the primary control unit
 
-- Winter Break 2026-2027 started! Project underway.
+### Experimentation and Prototyping: December 2026 - Present
+- Winter Break 2026-2027 started 12/20/26! Project underway.
     - Early experimentation with servos controlled by a joystick input completed (See: Experimentation Folder) 
     - Reconsidered material and prototyped disks in 6061 aluminum (See: Prototype Folder)
+    - Reconsidered material *again* and prototyped disks in acrylic (See: Prototype Folder)
+
+### Development: Future
+
+### Finalization: Future
+
+
 
 ## Disclaimer
 
