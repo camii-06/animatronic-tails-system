@@ -8,7 +8,13 @@ Inspired by Schwi Dola from No Game No Life: Zero (originally designed by Yuu Ka
 
 This project aims to design and build a lightweight, wearable animatronic tail system capable of smooth, expressive movement using servo-driven articulation, embedded control, and planned input-based control systems. 
 
-### Planned features: 
+## Tech Stack
+- Microcontroller: M5Stack Cardputer (ESP32-S3)
+- Language(s): C++
+- Actuators: PWM Servo Motors
+- Design/Fab: CAD, 6061 Aluminum, Acrylic, Resin
+
+## Planned features: 
 #### 4 motion states:  
   - **Attack** - alert/upward posture with mid-to-high intensity LED output
   - **Idle** - low-intensity LED output and randomized, slow movement
