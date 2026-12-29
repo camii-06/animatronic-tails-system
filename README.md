@@ -51,6 +51,8 @@ In active development.
 
 ### Finalization: Future
 
+### Cosplay Competition - Debut: March 2027 @ Anime Milwaukee 
+
 
 
 ## Disclaimer
